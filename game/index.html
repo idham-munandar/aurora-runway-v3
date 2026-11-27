@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daybreak Circuit — a dawn flight rally</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b0e14; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+  #stage { position: relative; width: min(100vw, 160vh); aspect-ratio: 8 / 5; }
+  canvas { display: block; width: 100%; height: 100%; background: #1a2436; }
+  #test-result { position: absolute; left: 8px; bottom: 8px; color: #7dff8a; font: 12px monospace; white-space: pre; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="screen" width="1280" height="800"></canvas>
+  <div id="test-result"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
